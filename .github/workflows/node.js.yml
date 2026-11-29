@@ -24,4 +24,4 @@ jobs:
     - name: install newman
       run: npm install -g newman
     - name: run test
-      run: newman run projects.postman_collection.json --env-var "USER=CAMBIAR_USUARIO"  --env-var "PASSWORD=CAMBIAR_CLAVE"
+      run: newman run projects.postman_collection.json --env-var "USER=jasminchis12@hotmail.com"  --env-var "PASSWORD=Gttojs44%%"
